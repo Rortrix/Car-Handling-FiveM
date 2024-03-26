@@ -2,6 +2,7 @@
 <CHandlingDataMgr>
 
   <!-- Class Handling Guide
+My name is Rortrix
     - fHandBrakeForce: 1.5
     - fTractionCurveLateral: 19.5
     - fTractionLossMult > 0.8 if it is not classed as off-road or rally
